@@ -1,8 +1,8 @@
-# Linux 2.2.7 · Signatur und Kompatibilität
+# Linux 2.2.10 · Signatur und Kompatibilität
 
-Die nativen Linux-2.2.7-Pakete x86_64 GUI/Headless und ARM64 GUI/Headless
+Die nativen Linux-2.2.10-Pakete x86_64 GUI/Headless und ARM64 GUI/Headless
 sind mit dem bisherigen RSA-Release-Schlüssel signiert und mit den
-[öffentlichen SHA-256-Werten](SHA256SUMS-2.2.7.txt) dokumentiert. Der Client
+[öffentlichen SHA-256-Werten](SHA256SUMS-2.2.10.txt) dokumentiert. Der Client
 prüft vor einem Update Signatur, Paket-Hash, Architektur und Variante.
 Weder Gateway-Version noch anonyme GitHub-API sind eine zusätzliche
 Binary-Freigabe. Bei bereits verbundenen Geräten verlangt der Wechsel des

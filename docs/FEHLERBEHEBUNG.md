@@ -1,4 +1,4 @@
-# Linux 2.2.7 · Fehlerbehebung
+# Linux 2.2.10 · Fehlerbehebung
 
 Bei Linux 2.2.7 zeigt `fclient connect` die Auswahl zwischen Hosted-Kundenkonto
 und privatem Gateway. `fclient connection status` gibt den aktuellen
@@ -97,3 +97,12 @@ Bitte nur **bereinigte** Angaben: Distribution, `uname -m`, GUI/Headless, Client
 ## Linux 2.2.5: Hosted Headless / account_browser_unavailable
 
 commander-client status muss die Version 2.2.5 anzeigen. commander-client account connect liefert einen Code und eine Bestätigungsadresse, die auf einem anderen Gerät im Browser geöffnet werden. Der Headless-Server benötigt keinen Browser. Die private Gateway-Kopplung über commander-client setup bleibt ein eigener Weg. Für den Übergang von 2.2.4 ist der vorhandene signierte OTA-Kanal vorgesehen, nicht ein unsigniertes Archiv.
+
+## Einrichtung wird mit „403“ oder „error code 1010“ abgelehnt
+
+Clients vor 2.2.10 senden bei der Einrichtung keine eigene Produktkennung,
+der gehostete Dienst lehnt sie dann ab. Auf 2.2.10 aktualisieren
+(`commander-client update --check`, danach `commander-client update`) oder
+2.2.10 neu installieren und die Einrichtung wiederholen. Meldet 2.2.10
+„enrollment rejected by gateway“, ist der Gerätecode ungültig, abgelaufen
+oder schon benutzt: einen neuen Code im Konto bzw. Gateway erzeugen.

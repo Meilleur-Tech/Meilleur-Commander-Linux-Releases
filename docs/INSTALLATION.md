@@ -1,4 +1,4 @@
-# Installation und Betrieb · Meilleur Commander Linux 2.2.7
+# Installation und Betrieb · Meilleur Commander Linux 2.2.10
 
 [← README](../README.md) · [Aktueller Release](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/latest) · [Fehlerbehebung](FEHLERBEHEBUNG.md)
 
@@ -23,15 +23,15 @@ uname -m
 
 ### Variante A: x86_64 Headless (Server, Chris' Testfall)
 
-1. Im [Release 2.2.7](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.7) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.7.tar.gz` herunterladen.
-2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.2.7.txt) prüfen.
+1. Im [Release 2.2.10](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.10) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.10.tar.gz` herunterladen.
+2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.2.10.txt) prüfen.
 3. Als normaler Benutzer:
 
 ```bash
 cd ~/Downloads
-sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.7.tar.gz
-tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.7.tar.gz
-cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.7
+sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.10.tar.gz
+tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.10.tar.gz
+cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.10
 ./install.sh
 ```
 
@@ -51,12 +51,12 @@ Der Setup-Dialog fragt die Gateway-HTTPS-Adresse ab. Nach Anforderung des Gerät
 
 ### Variante B: x86_64 GUI (Desktop, Chris' Testfall)
 
-Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.7.tar.gz` laden und prüfen. Dann:
+Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.10.tar.gz` laden und prüfen. Dann:
 
 ```bash
 cd ~/Downloads
-tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.7.tar.gz
-cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.7
+tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.10.tar.gz
+cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.10
 ./install.sh --background on --tray on
 commander-client status
 ~/.local/bin/meilleur-commander-client
@@ -146,7 +146,7 @@ Bei der ersten x86_64-Abnahme am besten diese Ergebnisse notieren, ohne Geheimni
 4. Gateway/Pairing erfolgreich; Verbindungsanzeige bleibt auf **verbunden**.
 5. Headless: HTTPS-WebUI, Passwortwechsel, Gateway-Auswahl und WebUI-Updateprüfung testen. GUI: sichtbares Fenster, Tray-Fallback und Updatefunktion.
 6. `commander-client update --check` zeigt die neue Terminalübersicht; `--json` liefert gültiges JSON.
-7. Falls eine ältere signierte Version als Ausgangspunkt vorhanden ist: 2.2.1 → 2.2.7 und Rollback prüfen; Geräteidentität vor/nach Update gleich.
+7. Falls eine ältere signierte Version als Ausgangspunkt vorhanden ist: 2.2.1 → 2.2.10 und Rollback prüfen; Geräteidentität vor/nach Update gleich.
 8. Fehlersuche ohne vertrauliche Daten über [Fehlerbehebung](FEHLERBEHEBUNG.md), danach reproduzierbaren Befund im [Commander-Issue-Tracker](https://github.com/Meilleur-Tech/Meilleur-Commander/issues) dokumentieren.
 
 **Abnahmestand:** ARM64 Headless 2.2.1 → 2.2.7 → 2.2.1 mit erhaltener Verbindung/Pairing erfolgreich getestet. Ein breiter, unabhängiger x86_64-GUI-/Headless-Endkundentest und NAS-Pakete werden damit **nicht** behauptet.
