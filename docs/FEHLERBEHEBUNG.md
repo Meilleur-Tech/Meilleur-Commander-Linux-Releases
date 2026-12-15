@@ -1,4 +1,21 @@
-# Linux 2.2.10 · Fehlerbehebung
+# Linux 2.2.11 · Fehlerbehebung
+
+**Nach dem Trennen lässt sich kein anderes Hosted-Konto verbinden?** Eine
+frühere Einrichtung besteht noch. In dieser Version ist der einzige Weg ein
+Neuanfang: `fclient uninstall --purge`, danach den Client neu installieren.
+Dabei werden die Kopplung, der Zugang zur WebUI (Benutzer und Passwort) und
+alle lokalen Daten des Clients (`~/.local/state/meilleur-client`) gelöscht.
+Ein eigener Fabric Commander lässt sich ohne diesen Schritt neu koppeln:
+`fclient disconnect`, dann `fclient connect private --gateway https://<adresse>`.
+
+**Noch nicht eingerichtet?** Mit dem aktuellen Installer neu installieren;
+ohne Option richtet er den Client für das gehostete Kundenkonto ein.
+
+**Einrichtung scheitert?** Die Meldung nennt die Ursache (Rechte, Adresse,
+DNS, TLS oder HTTP). `fclient status` und `fclient connection status` zeigen
+Ziel und Kopplungsstatus.
+
+## Linux 2.2.10 · Fehlerbehebung
 
 Bei Linux 2.2.7 zeigt `fclient connect` die Auswahl zwischen Hosted-Kundenkonto
 und privatem Gateway. `fclient connection status` gibt den aktuellen

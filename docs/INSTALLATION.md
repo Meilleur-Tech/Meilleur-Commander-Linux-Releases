@@ -1,4 +1,4 @@
-# Installation und Betrieb · Meilleur Commander Linux 2.2.10
+# Installation und Betrieb · Meilleur Commander Linux 2.2.11
 
 [← README](../README.md) · [Aktueller Release](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/latest) · [Fehlerbehebung](FEHLERBEHEBUNG.md)
 
@@ -21,17 +21,19 @@ uname -m
 
 ## Neue Installation
 
+**Ziel wählen:** `./install.sh` ohne Option richtet den Client für das gehostete Kundenkonto ein; verbinden mit `fclient connect hosted` (Headless: Bestätigungsadresse und Code auf einem anderen Gerät im Browser öffnen) oder im GUI. Für einen eigenen Fabric Commander (Unternehmen) `./install.sh --gateway https://<adresse>` oder später `fclient connect private --gateway https://<adresse>`; dafür ist auch der unten beschriebene Weg mit `commander-client setup` gedacht.
+
 ### Variante A: x86_64 Headless (Server, Chris' Testfall)
 
-1. Im [Release 2.2.10](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.10) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.10.tar.gz` herunterladen.
-2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.2.10.txt) prüfen.
+1. Im [Release 2.2.11](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.11) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.11.tar.gz` herunterladen.
+2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.2.11.txt) prüfen.
 3. Als normaler Benutzer:
 
 ```bash
 cd ~/Downloads
-sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.10.tar.gz
-tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.10.tar.gz
-cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.10
+sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.11.tar.gz
+tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.11.tar.gz
+cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.11
 ./install.sh
 ```
 
@@ -51,12 +53,12 @@ Der Setup-Dialog fragt die Gateway-HTTPS-Adresse ab. Nach Anforderung des Gerät
 
 ### Variante B: x86_64 GUI (Desktop, Chris' Testfall)
 
-Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.10.tar.gz` laden und prüfen. Dann:
+Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.11.tar.gz` laden und prüfen. Dann:
 
 ```bash
 cd ~/Downloads
-tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.10.tar.gz
-cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.10
+tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.11.tar.gz
+cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.11
 ./install.sh --background on --tray on
 commander-client status
 ~/.local/bin/meilleur-commander-client
