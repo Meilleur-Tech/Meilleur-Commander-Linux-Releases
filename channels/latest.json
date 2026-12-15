@@ -1,86 +1,86 @@
 {
   "assets": [
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/Meilleur-Commander-Client-Linux-HEADLESS-arm64-2.2.10.zip",
-      "digest": "sha256:2832a2ebb9903ac14dbe7897c1dd178828ba7fbe038cda29f4782deeac7c49b0",
-      "name": "Meilleur-Commander-Client-Linux-HEADLESS-arm64-2.2.10.zip",
-      "size": 33743953,
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/Meilleur-Commander-Client-Linux-HEADLESS-arm64-2.2.11.zip",
+      "digest": "sha256:97f7b42f711b9175c0daec19c60a41febc9e1acbb6d76a686aa623cd668d61db",
+      "name": "Meilleur-Commander-Client-Linux-HEADLESS-arm64-2.2.11.zip",
+      "size": 33405303,
       "state": "uploaded"
     },
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.10.zip",
-      "digest": "sha256:5af464759dfd1ec61a36eac36b952748694215a7790da1f5a89d0137095a9468",
-      "name": "Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.10.zip",
-      "size": 35183539,
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.11.zip",
+      "digest": "sha256:ba9bf857336932bdd53e3d8c3be94dff6593f13f9c5cb44267c96d02ec697616",
+      "name": "Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.11.zip",
+      "size": 34731390,
       "state": "uploaded"
     },
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/Meilleur-Commander-Client-Linux-arm64-2.2.10.zip",
-      "digest": "sha256:a8706ba419062d189b4ef79b4abca011b29efa752142229f86065608d3705f87",
-      "name": "Meilleur-Commander-Client-Linux-arm64-2.2.10.zip",
-      "size": 80376692,
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/Meilleur-Commander-Client-Linux-arm64-2.2.11.zip",
+      "digest": "sha256:9f1e1b4dff8225be0cf916efb5f6c59bcc0f454a92b3ff19992ce16160f9f397",
+      "name": "Meilleur-Commander-Client-Linux-arm64-2.2.11.zip",
+      "size": 80048373,
       "state": "uploaded"
     },
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/Meilleur-Commander-Client-Linux-x86_64-2.2.10.zip",
-      "digest": "sha256:1a82c94cf86001e7683a286408942239ea84c5a103cac181dae8818f2d0c0d22",
-      "name": "Meilleur-Commander-Client-Linux-x86_64-2.2.10.zip",
-      "size": 84695899,
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/Meilleur-Commander-Client-Linux-x86_64-2.2.11.zip",
+      "digest": "sha256:c23cf2cd9b0b3df419578753c5a1c7eb7aad43e3f6e9e233494d335538c3dd53",
+      "name": "Meilleur-Commander-Client-Linux-x86_64-2.2.11.zip",
+      "size": 84264159,
       "state": "uploaded"
     },
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/fabric-linux-arm64-gui-2.2.10-channel.json",
-      "digest": "sha256:f1417021688d49409df2af6972d8753ff4d01520853e3bb7ae862e5a8c2ab510",
-      "name": "fabric-linux-arm64-gui-2.2.10-channel.json",
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/fabric-linux-arm64-gui-2.2.11-channel.json",
+      "digest": "sha256:5bd65ef8d00d81f43362e915466d547a04a89e3b46b11cbd9d208504acdd5a24",
+      "name": "fabric-linux-arm64-gui-2.2.11-channel.json",
       "size": 1003,
       "state": "uploaded"
     },
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/fabric-linux-arm64-gui-2.2.10-manifest.json",
-      "digest": "sha256:b671c8b6d6fb04a4e23e506d930cdcd68eee1681f43c20a8e6c3fd6424141f11",
-      "name": "fabric-linux-arm64-gui-2.2.10-manifest.json",
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/fabric-linux-arm64-gui-2.2.11-manifest.json",
+      "digest": "sha256:e71cf8db8bfff5f248222df6a3622127f37c057f702baae463c627db1c501cc8",
+      "name": "fabric-linux-arm64-gui-2.2.11-manifest.json",
       "size": 1196,
       "state": "uploaded"
     },
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/fabric-linux-arm64-headless-2.2.10-channel.json",
-      "digest": "sha256:847aa8b8cc48cce939eab7352c0325748491068def4f8f0ee454d16c2f00dd10",
-      "name": "fabric-linux-arm64-headless-2.2.10-channel.json",
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/fabric-linux-arm64-headless-2.2.11-channel.json",
+      "digest": "sha256:262b316ff0bc7c83243fee2982c0b15914f92f1f899f5cfa7692eb9d42b76797",
+      "name": "fabric-linux-arm64-headless-2.2.11-channel.json",
       "size": 1017,
       "state": "uploaded"
     },
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/fabric-linux-arm64-headless-2.2.10-manifest.json",
-      "digest": "sha256:b7cab4903d14ca89411136ace1e356df16e6885c91a03f7010098aef215b65ff",
-      "name": "fabric-linux-arm64-headless-2.2.10-manifest.json",
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/fabric-linux-arm64-headless-2.2.11-manifest.json",
+      "digest": "sha256:65a9083ab490fc8ff947509208b290deab7329e1501df1c11b58934d863ccc73",
+      "name": "fabric-linux-arm64-headless-2.2.11-manifest.json",
       "size": 1196,
       "state": "uploaded"
     },
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/fabric-linux-x86_64-gui-2.2.10-channel.json",
-      "digest": "sha256:d8c95e9c8a58462c7e5469c01b208b8b0066a04167eae53341885f27a2d9c03f",
-      "name": "fabric-linux-x86_64-gui-2.2.10-channel.json",
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/fabric-linux-x86_64-gui-2.2.11-channel.json",
+      "digest": "sha256:44977a3bcbd1e3a03da10867f102285743c67e3ab9e1d1a258dd4fc43b46413c",
+      "name": "fabric-linux-x86_64-gui-2.2.11-channel.json",
       "size": 1005,
       "state": "uploaded"
     },
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/fabric-linux-x86_64-gui-2.2.10-manifest.json",
-      "digest": "sha256:fbafec11f075c4cfaa99a3d186b06c1ec85c2af73656ebe6c988b2956f28a290",
-      "name": "fabric-linux-x86_64-gui-2.2.10-manifest.json",
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/fabric-linux-x86_64-gui-2.2.11-manifest.json",
+      "digest": "sha256:a486fc85cb7e9a4a559543490e4d40468ace5d49023bb710646253ec9c6da571",
+      "name": "fabric-linux-x86_64-gui-2.2.11-manifest.json",
       "size": 1197,
       "state": "uploaded"
     },
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/fabric-linux-x86_64-headless-2.2.10-channel.json",
-      "digest": "sha256:9be9876bfa000870e11724cd1c6b6982f1606acc623f0d6b06807df9b7898f5e",
-      "name": "fabric-linux-x86_64-headless-2.2.10-channel.json",
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/fabric-linux-x86_64-headless-2.2.11-channel.json",
+      "digest": "sha256:4ce1effef122ea6eb87fb8962a092295ee51839af7d7c00d64ce979dfba39ea1",
+      "name": "fabric-linux-x86_64-headless-2.2.11-channel.json",
       "size": 1019,
       "state": "uploaded"
     },
     {
-      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.10/fabric-linux-x86_64-headless-2.2.10-manifest.json",
-      "digest": "sha256:5761fef22650f1e2a8e791e096297830b96ccc0bbc8a85e3e11e7ccde27dfe7e",
-      "name": "fabric-linux-x86_64-headless-2.2.10-manifest.json",
+      "browser_download_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.11/fabric-linux-x86_64-headless-2.2.11-manifest.json",
+      "digest": "sha256:0fa0a8e1367471cb8ce7bb10abe198e02546cd68afdf81eba42cc7f76c5c4adf",
+      "name": "fabric-linux-x86_64-headless-2.2.11-manifest.json",
       "size": 1197,
       "state": "uploaded"
     }
@@ -88,5 +88,5 @@
   "draft": false,
   "prerelease": false,
   "schema": "fabric-client-public-latest/v1",
-  "tag_name": "linux-client-v2.2.10"
+  "tag_name": "linux-client-v2.2.11"
 }
