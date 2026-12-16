@@ -1,4 +1,4 @@
-# Linux 2.2.11 · Fehlerbehebung
+# Linux 2.2.12 · Fehlerbehebung
 
 **Nach dem Trennen lässt sich kein anderes Hosted-Konto verbinden?** Eine
 frühere Einrichtung besteht noch. In dieser Version ist der einzige Weg ein
