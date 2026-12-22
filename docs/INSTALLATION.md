@@ -1,4 +1,4 @@
-# Installation und Betrieb · Meilleur Commander Linux 2.2.12
+# Installation und Betrieb · Meilleur Commander Linux 2.2.13
 
 [← README](../README.md) · [Aktueller Release](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/latest) · [Fehlerbehebung](FEHLERBEHEBUNG.md)
 
@@ -25,15 +25,15 @@ uname -m
 
 ### Variante A: x86_64 Headless (Server, Chris' Testfall)
 
-1. Im [Release 2.2.12](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.12) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.12.tar.gz` herunterladen.
-2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.2.12.txt) prüfen.
+1. Im [Release 2.2.13](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.13) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.13.tar.gz` herunterladen.
+2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.2.13.txt) prüfen.
 3. Als normaler Benutzer:
 
 ```bash
 cd ~/Downloads
-sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.12.tar.gz
-tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.12.tar.gz
-cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.12
+sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.13.tar.gz
+tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.13.tar.gz
+cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.13
 ./install.sh
 ```
 
@@ -53,12 +53,12 @@ Der Setup-Dialog fragt die Gateway-HTTPS-Adresse ab. Nach Anforderung des Gerät
 
 ### Variante B: x86_64 GUI (Desktop, Chris' Testfall)
 
-Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.12.tar.gz` laden und prüfen. Dann:
+Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.13.tar.gz` laden und prüfen. Dann:
 
 ```bash
 cd ~/Downloads
-tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.12.tar.gz
-cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.12
+tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.13.tar.gz
+cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.13
 ./install.sh --background on --tray on
 commander-client status
 ~/.local/bin/meilleur-commander-client

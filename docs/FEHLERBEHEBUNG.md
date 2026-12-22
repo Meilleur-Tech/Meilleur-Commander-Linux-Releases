@@ -1,4 +1,25 @@
-# Linux 2.2.12 · Fehlerbehebung
+# Linux 2.2.13 · Fehlerbehebung
+
+## `fclient copy` bricht ab
+
+| Exit | Bedeutung | Was tun |
+|---|---|---|
+| 2 | Angaben unvollständig oder Anfrage zu lang | Aufruf prüfen, kürzere Pfade |
+| 3, 4 | abgelehnt oder fehlgeschlagen | Meldung lesen; Freigaben auf beiden Geräten prüfen |
+| 5 | Ausgang offen | zuerst auf dem Ziel nachsehen oder mit `--request-id` nachfragen |
+| 6, 7 | geschrieben, aber nicht bestätigt, oder Prüfsumme abweichend | Datei auf dem Ziel prüfen |
+| 10 | keine brauchbare Kopplung, Adresse oder CA-Datei | neu koppeln |
+| 11 | vor dem Senden nicht erreichbar oder abgebrochen | Netz und Adresse prüfen |
+| 12, 13 | Anmeldung oder Freigabe fehlt | Kopplung und Freigaben prüfen |
+| 14 | Dienst nicht verfügbar | später erneut |
+| 15 | unerwartete Ablehnung | Meldung an den Support |
+
+## Befehl als fehlgeschlagen gemeldet, obwohl er lief
+
+Bei sehr großer Ausgabe möglich. Vor einer Wiederholung auf dem Gerät prüfen,
+ob der Befehl bereits gewirkt hat, und die Ausgabe einschränken.
+
+## Weiter gültig
 
 **Nach dem Trennen lässt sich kein anderes Hosted-Konto verbinden?** Eine
 frühere Einrichtung besteht noch. In dieser Version ist der einzige Weg ein
