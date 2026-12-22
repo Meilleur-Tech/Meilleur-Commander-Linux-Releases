@@ -1,12 +1,12 @@
 {
-  "asset_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.12/Meilleur-Commander-Client-Linux-HEADLESS-arm64-2.2.12.zip",
+  "asset_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.13/Meilleur-Commander-Client-Linux-HEADLESS-arm64-2.2.13.zip",
   "channel": "linux-arm64-headless",
-  "client_version": "2.2.12",
-  "manifest_sha256": "9526612ccdff105cef479ef1bc414c7b6a046d71bafccecd8407c6626453ee68",
+  "client_version": "2.2.13",
+  "manifest_sha256": "fd25b23c599f6726773494b58388a2c6ce2c30b44dd24eb57f130ac6c0712913",
   "schema": "fabric-linux-independent-channel/v1",
   "signature": {
     "algorithm": "rsa-sha256",
     "key_id": "mc-client-caf94007b07dc90b",
-    "value": "UZyqntX/ipZO5FiTgRU8Buy0wOaTAWJGnA9V+msLMa00401d9mgrHRUIT5zjlrmEgRjaQVoxPs1aiEMq43C6i40JG+O16vkPIWlgpHOm/l7f/DuBTP3/UpC3M1iBAHoggxqD2eO8XoelAP0VNR9tw/CyUc/E2tnHAGJ1E22zaTt1EOKd55hOGrP7760lAuNUdygczqSBNPTp0SgamLpGkm/hkY/vNOh8B9pB8axiKcBSNU8fZLPY05W+noD+w31qN+TRl/5uqe3yCLNJXYba1kl1LScAZN8qbhiW41y+LJMVv9w5w/3qZXvKi3nQXYqr7sf9sT3uy5W+AyH5q5lrpEDDrVACJqxQ4ECJuhAGGkaGYTCOTi6zZATakAJ49Bszb9HDqfwexchKfVZ6DUtpalPvHorvzB9hhAmri7DYqAwlehyRWI6eymWroU50tWUNe9oMGKBfk2ewV/0cXOBKtYq7by6nUZ9ikDa5fHPzF5t8Ovkh/Ky+HYMOgtMdZRWW"
+    "value": "UxaxHCEeZnp6q5wJraIpG1d9o8VUv8bZ6MltaW+QYDeyPBUUIVFzqs495p9ozDf0yMqu/3UuA88YkRLjsYRbl46UA+TjECMdBZFTj+kVyK7J8Q4zqggiB8cG3N1YM6/St4R3TP+zEDkKhb4Ricj+smIrTJ974bqe5dgSVFgAPZcrG89nYXR7WP6lGAyzImPHTPHQGEvWgl6rjJ4QhZwHEH6urooc0mmvNiXctkU+FIsXWJMokpvFSofXAy/K6f4nCv1w6pFVtjocULrwPM4X/OlIS0jWZ/xy8A9DSjs91gS24uvAfYzQhqGwoeQQcOZQuRjLzS2ZUtsNipujFwSoD9uteSXonDhMMRHlt8YSuBBlP2HK+JeEQjO1InGrhylK1/t++rjv2iYsydr0gjcLoeZBJdnKv2kLCcwMsTqJGp97X6c4g6pbHBAi3NsHp6zFoczBaOpZm/ewQRElkAZ9SroesxtE5kaiXNglFVk71PJFRfxTr7/GScTwuHpVgjJ3"
   }
 }
