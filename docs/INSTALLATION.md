@@ -1,4 +1,4 @@
-# Installation und Betrieb · Meilleur Commander Linux 2.2.13
+# Installation und Betrieb · Meilleur Fabric Commander Linux 2.2.14
 
 [← README](../README.md) · [Aktueller Release](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/latest) · [Fehlerbehebung](FEHLERBEHEBUNG.md)
 
@@ -21,19 +21,19 @@ uname -m
 
 ## Neue Installation
 
-**Ziel wählen:** `./install.sh` ohne Option richtet den Client für das gehostete Kundenkonto ein; verbinden mit `fclient connect hosted` (Headless: Bestätigungsadresse und Code auf einem anderen Gerät im Browser öffnen) oder im GUI. Für einen eigenen Fabric Commander (Unternehmen) `./install.sh --gateway https://<adresse>` oder später `fclient connect private --gateway https://<adresse>`; dafür ist auch der unten beschriebene Weg mit `commander-client setup` gedacht.
+**Ziel wählen:** `./install.sh` ohne Option richtet den Client für das gehostete Kundenkonto ein; verbinden mit `fclient connect hosted` (Headless: Bestätigungsadresse und Code auf einem anderen Gerät im Browser öffnen) oder im GUI. Für einen eigenen Meilleur Fabric Commander (Unternehmen) `./install.sh --gateway https://<adresse>` oder später `fclient connect private --gateway https://<adresse>`; dafür ist auch der unten beschriebene Weg mit `commander-client setup` gedacht.
 
-### Variante A: x86_64 Headless (Server, Chris' Testfall)
+### Variante A: x86_64 Headless (Server)
 
-1. Im [Release 2.2.13](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.13) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.13.tar.gz` herunterladen.
-2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.2.13.txt) prüfen.
+1. Im [Release 2.2.14](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.14) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.14.tar.gz` herunterladen.
+2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.2.14.txt) prüfen.
 3. Als normaler Benutzer:
 
 ```bash
 cd ~/Downloads
-sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.13.tar.gz
-tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.13.tar.gz
-cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.13
+sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.14.tar.gz
+tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.14.tar.gz
+cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.14
 ./install.sh
 ```
 
@@ -51,14 +51,14 @@ Der Setup-Dialog fragt die Gateway-HTTPS-Adresse ab. Nach Anforderung des Gerät
 
 **Sicherheitsregel:** WebUI-Zugang, Aktivierungscode und Zertifikatsfingerabdruck niemals in öffentliche Issues oder Screenshots mit Geheimnissen übernehmen.
 
-### Variante B: x86_64 GUI (Desktop, Chris' Testfall)
+### Variante B: x86_64 GUI (Desktop)
 
-Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.13.tar.gz` laden und prüfen. Dann:
+Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.14.tar.gz` laden und prüfen. Dann:
 
 ```bash
 cd ~/Downloads
-tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.13.tar.gz
-cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.13
+tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.14.tar.gz
+cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.14
 ./install.sh --background on --tray on
 commander-client status
 ~/.local/bin/meilleur-commander-client
@@ -72,22 +72,16 @@ Genau dieselben Schritte, aber jeweils `arm64` im Archivnamen verwenden und die 
 
 ## Bestehenden Client aktualisieren
 
-Ein vorhandener 2.2.1-Client darf **ohne neue Installation** über seinen vom Gateway zugewiesenen, signierten Kanal aktualisiert werden:
+Keine neue Installation nötig. Der Client holt das signierte Update über den öffentlichen Linux-Kanal:
 
 ```bash
-# Auf 2.2.1 den bestehenden Alias verwenden:
-meilleur-client update --check
-meilleur-client update
-
-# Danach, ab 2.2.7:
-commander-client status
 commander-client update --check
-commander-client update --check --json
+commander-client update
+commander-client status
 ```
 
-Damit bleibt die vorhandene Geräte-ID und Kopplung erhalten. Der neue Launcher `commander-client` wird bei einem regulären Start/Statusaufruf des aktualisierten Cores automatisch ergänzt, ohne einen Installer ein zweites Mal auszuführen. Bestehende persönliche Dateien/Symlinks werden dafür nicht überschrieben. Der frühere Befehl `meilleur-client` bleibt kompatibel.
-
-Ein Update wird **nur angeboten**, wenn das Gateway der richtigen Architektur und GUI-/Headless-Variante ein authentifiziertes, kompatibles Manifest zuweist. Das GitHub-Label `Latest` schaltet kein Gateway automatisch um.
+Geräte-ID, Kopplung und Freigaben bleiben erhalten. **Bitte alle Geräte auf 2.2.14 bringen, das nächste
+Update setzt es voraus.**
 
 ### Rollback
 
@@ -136,24 +130,9 @@ commander-client uninstall
 commander-client uninstall --purge
 ```
 
-Ohne `--purge` bleiben die lokalen Benutzer-/Kopplungsdaten erhalten. Nach einer `--purge`-Entfernung ist eine erneute Gerätefreigabe erforderlich. Nicht mit älteren separaten `.deb`-Preview-Installationen verwechseln: Die hier beschriebenen **2.2.7-Assets sind TAR.GZ und signierte Update-ZIPs, keine .deb-Dateien**.
+Ohne `--purge` bleiben die lokalen Benutzer-/Kopplungsdaten erhalten. Nach einer `--purge`-Entfernung ist eine erneute Gerätefreigabe erforderlich. Nicht mit älteren separaten `.deb`-Preview-Installationen verwechseln: Die hier beschriebenen **2.2.14-Assets sind TAR.GZ und signierte Update-ZIPs, keine .deb-Dateien**.
 
-## Abnahmeprotokoll für Chris
+## Hosted-Konto ohne lokalen Browser
 
-Bei der ersten x86_64-Abnahme am besten diese Ergebnisse notieren, ohne Geheimnisse weiterzugeben:
-
-1. `uname -m` und Linux-Distribution/Version; welche **GUI-/Headless**-Variante wurde verwendet?
-2. SHA-256 der heruntergeladenen TAR.GZ-Datei gegen die Release-Prüfsummen.
-3. Installation **ohne sudo** erfolgreich; `command -v commander-client` sowie `commander-client status` funktionieren.
-4. Gateway/Pairing erfolgreich; Verbindungsanzeige bleibt auf **verbunden**.
-5. Headless: HTTPS-WebUI, Passwortwechsel, Gateway-Auswahl und WebUI-Updateprüfung testen. GUI: sichtbares Fenster, Tray-Fallback und Updatefunktion.
-6. `commander-client update --check` zeigt die neue Terminalübersicht; `--json` liefert gültiges JSON.
-7. Falls eine ältere signierte Version als Ausgangspunkt vorhanden ist: 2.2.1 → 2.2.10 und Rollback prüfen; Geräteidentität vor/nach Update gleich.
-8. Fehlersuche ohne vertrauliche Daten über [Fehlerbehebung](FEHLERBEHEBUNG.md), danach reproduzierbaren Befund im [Commander-Issue-Tracker](https://github.com/Meilleur-Tech/Meilleur-Commander/issues) dokumentieren.
-
-**Abnahmestand:** ARM64 Headless 2.2.1 → 2.2.7 → 2.2.1 mit erhaltener Verbindung/Pairing erfolgreich getestet. Ein breiter, unabhängiger x86_64-GUI-/Headless-Endkundentest und NAS-Pakete werden damit **nicht** behauptet.
-
-
-## Linux 2.2.7: Hosted-Kontoanmeldung ohne lokalen Browser
-
-Auf einem Headless-Server commander-client account connect starten, angezeigte Verifikationsadresse auf einem anderen Browsergerät öffnen und den einmaligen Code bestätigen. Der Linux-Server selbst benötigt keinen lokalen Browser. Für private Gateway-Kopplung bleibt commander-client setup verfügbar. Bereits installierte 2.2.4-Clients verwenden den bisherigen signierten Kanal für den ersten Übergang auf 2.2.7, danach GitHub Latest.
+Auf einem Headless-Server `commander-client account connect` starten, die angezeigte Adresse auf einem
+anderen Gerät im Browser öffnen und den einmaligen Code bestätigen.

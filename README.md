@@ -1,15 +1,17 @@
-# Fabric Commander Client · Linux
+# Meilleur Fabric Commander · Linux-Client
 
-**Offizielle Linux-Downloads für Fabric Commander** | Official Linux client distributions.
+[![Fabric Commander MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/live.meilleur/fabric-commander/badges/score.svg)](https://glama.ai/mcp/connectors/live.meilleur/fabric-commander)
 
-[**Aktuelle Version herunterladen (Latest)**](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/latest) · [Release-Änderungen 2.2.13](docs/RELEASE-NOTES-2.2.13.md) · [Installation 2.2.13 (DE)](docs/INSTALLATION-2.2.13.md) · [Fehlerbehebung (DE)](docs/FEHLERBEHEBUNG.md) · [Prüfsummen & Sicherheit 2.2.13](docs/SICHERHEIT-2.2.13.md)
+**Offizielle Linux-Downloads für Meilleur Fabric Commander** | Official Linux client distributions.
 
-**Aktueller Linux-Release 2.2.13**, vollständig signiert und veröffentlicht für zwei CPU-Architekturen und zwei getrennte Clientvarianten. Native RSA-signierte Updates bleiben an die passende CPU-Architektur und GUI/Headless-Variante gebunden. Der unabhängige Linux-OTA-Kanal verifiziert zusätzliche signierte Kanaldeskriptoren und funktioniert bei einem ausgefallenen Gateway ohne eine Gateway-Freigabe. Das Linux-Release ist unabhängig von Gateway-, Windows- und macOS-Versionen.
+[**Aktuelle Version herunterladen (Latest)**](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/latest) · [Release-Änderungen 2.2.14](docs/RELEASE-NOTES-2.2.14.md) · [Installation 2.2.14 (DE)](docs/INSTALLATION-2.2.14.md) · [Fehlerbehebung (DE)](docs/FEHLERBEHEBUNG.md) · [Prüfsummen & Sicherheit 2.2.14](docs/SICHERHEIT-2.2.14.md)
 
-Neu in 2.2.13: `fclient copy` kopiert UTF-8-Textdateien bis 256 KiB über den Fabric Commander auf ein anderes
-Gerät. Dazu Korrekturen an der Bridge (Auftrag und Ergebnis bei Meldefehlern, Zeitgrenzen, Neuinstallation).
-Vor dem Wiederholen eines Befehls mit sehr großer Ausgabe prüfen, ob er bereits lief. Alle Änderungen stehen
-in den [Release-Änderungen 2.2.13](docs/RELEASE-NOTES-2.2.13.md).
+**Aktueller Linux-Release 2.2.14**, vollständig signiert und veröffentlicht für zwei CPU-Architekturen und zwei getrennte Clientvarianten. Native RSA-signierte Updates bleiben an die passende CPU-Architektur und GUI/Headless-Variante gebunden. Der unabhängige Linux-OTA-Kanal verifiziert zusätzliche signierte Kanaldeskriptoren und funktioniert bei einem ausgefallenen Gateway ohne eine Gateway-Freigabe. Das Linux-Release ist unabhängig von Gateway-, Windows- und macOS-Versionen.
+
+Neu in 2.2.14: Passwörter und Schlüssel aus Befehlen werden im lokalen Verlauf besser geschwärzt, alte
+Einträge im Detail-Verlauf werden einmal entfernt, und die `companion`-Befehle sind entfallen.
+**Bitte alle Geräte auf 2.2.14 bringen, das nächste Update setzt es voraus.** Alle Änderungen stehen
+in den [Release-Änderungen 2.2.14](docs/RELEASE-NOTES-2.2.14.md).
 
 ## Welche Datei brauche ich?
 
@@ -21,10 +23,10 @@ uname -m
 
 | System | Desktop mit GUI | Server ohne Desktop (Headless) |
 |---|---|---|
-| `x86_64` (AMD/Intel 64 Bit) | [GUI x86_64 2.2.13](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.13/Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.13.tar.gz) | [Headless x86_64 2.2.13](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.13/Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.13.tar.gz) |
-| `aarch64` / `arm64` (ARM 64 Bit) | [GUI ARM64 2.2.13](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.13/Meilleur-Commander-Client-Linux-GUI-arm64-2.2.13.tar.gz) | [Headless ARM64 2.2.13](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.13/Meilleur-Commander-Client-Linux-HEADLESS-arm64-2.2.13.tar.gz) |
+| `x86_64` (AMD/Intel 64 Bit) | [GUI x86_64 2.2.14](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.14/Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.14.tar.gz) | [Headless x86_64 2.2.14](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.14/Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.14.tar.gz) |
+| `aarch64` / `arm64` (ARM 64 Bit) | [GUI ARM64 2.2.14](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.14/Meilleur-Commander-Client-Linux-GUI-arm64-2.2.14.tar.gz) | [Headless ARM64 2.2.14](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.2.14/Meilleur-Commander-Client-Linux-HEADLESS-arm64-2.2.14.tar.gz) |
 
-**Für die Neuinstallation die `.tar.gz`-Datei laden.** Die vier zusätzlich veröffentlichten `.zip`-Dateien sind die **architektur- und variantenabhängigen signierten Updatepakete**. Sie sind keine zweite Installationsmethode. Für 2.2.13 wird in diesem Release **kein .deb, .rpm, Synology-SPK oder QNAP-QPKG** bereitgestellt.
+**Für die Neuinstallation die `.tar.gz`-Datei laden.** Die vier zusätzlich veröffentlichten `.zip`-Dateien sind die **architektur- und variantenabhängigen signierten Updatepakete**. Sie sind keine zweite Installationsmethode. Für 2.2.14 wird in diesem Release **kein .deb, .rpm, Synology-SPK oder QNAP-QPKG** bereitgestellt.
 
 ## In wenigen Minuten installieren
 
@@ -32,8 +34,8 @@ Keine Root-Installation, kein Git-Checkout und keine eigene Python-Umgebung nöt
 
 ```bash
 cd ~/Downloads
-tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.13.tar.gz
-cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.13
+tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.14.tar.gz
+cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.14
 ./install.sh
 ```
 
@@ -53,7 +55,7 @@ commander-client update --check
 
 **Hosted CTRL Headless:** Im Linux-Terminal commander-client account connect starten. Die angezeigte Bestätigungsadresse samt einmaligem Code auf einem anderen Rechner oder Smartphone im Browser öffnen, beim Kundenkonto bestätigen und die Rückmeldung im Terminal abwarten. Auf dem Linux-Server ist dafür kein lokaler Browser nötig. **Privates Gateway:** Mit commander-client setup bleibt die bestehende direkte Gateway-Kopplung verfügbar. Der Headless-Installer bietet zusätzlich eine **HTTPS-Webverwaltung im LAN** mit anfänglichem Administratorzugang und verpflichtendem Passwortwechsel. Zugangsdaten und einmaligen Aktivierungscode nur der lokalen Installationsausgabe entnehmen und nicht auf GitHub posten.
 
-**Bestehende Installation?** Installierte Clients erhalten 2.2.13 als signiertes Update über den unabhängigen Linux-Kanal: commander-client update --check, danach commander-client update. Kopplung und lokale Clientdaten bleiben erhalten; Rollback verwendet einen vorhandenen alten Slot. **Wechsel zu einem anderen Hosted-Konto** nach dem Trennen: siehe [Fehlerbehebung](docs/FEHLERBEHEBUNG.md) (Neuanfang mit Datenverlust).
+**Bestehende Installation?** Installierte Clients erhalten 2.2.14 als signiertes Update über den unabhängigen Linux-Kanal: commander-client update --check, danach commander-client update. Kopplung und lokale Clientdaten bleiben erhalten; Rollback verwendet einen vorhandenen alten Slot. **Wechsel zu einem anderen Hosted-Konto** nach dem Trennen: siehe [Fehlerbehebung](docs/FEHLERBEHEBUNG.md) (Neuanfang mit Datenverlust).
 
 ## Die wichtigsten Befehle
 
@@ -79,17 +81,16 @@ Die interaktive Linux-CLI zeigt Status, Updateprüfung, Update und Rollback als 
 
 - [Installation und x64-Testablauf (DE)](docs/INSTALLATION.md)
 - [Häufige Probleme und Lösungen (DE)](docs/FEHLERBEHEBUNG.md)
-- [SHA-256-Prüfsummen der 20 signierten Release-Assets für 2.2.13](docs/SHA256SUMS-2.2.13.txt)
-- [Release 2.2.13 mit Änderungsübersicht](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.13)
-- [Fehler/Verbesserungen melden](https://github.com/Meilleur-Tech/Meilleur-Commander/issues) (keine Tokens, Kennwörter oder Enrollment-Codes hochladen)
+- [SHA-256-Prüfsummen der 20 signierten Release-Assets für 2.2.14](docs/SHA256SUMS-2.2.14.txt)
+- [Release 2.2.14 mit Änderungsübersicht](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.14)
 
-**Keine pauschale NAS-Freigabe:** Synology DSM und QNAP QTS/QuTS benötigen eigene SPK-/QPKG-, libc-, Dienst- und Geräteprüfungen; ARMv7/32-Bit wird nicht unterstützt. Ein ARM64-Prozessor allein beweist keine NAS-Kompatibilität. [NAS-Tracking #1668](https://github.com/Meilleur-Tech/Meilleur-Commander/issues/1668).
+**Keine pauschale NAS-Freigabe:** Synology DSM und QNAP QTS/QuTS benötigen eigene SPK-/QPKG-, libc-, Dienst- und Geräteprüfungen; ARMv7/32-Bit wird nicht unterstützt. Ein ARM64-Prozessor allein beweist keine NAS-Kompatibilität.
 
 ### Release-Vertrauensmodell
 
-Dieses Repository enthält öffentliche **Binärartefakte und Dokumentation**, nicht die privaten Signaturschlüssel. Das GitHub-Label **Latest** zeigt die öffentlich angebotene Version, ist aber **kein Signatur- oder Vertrauensbeweis**. Der Linux-Client 2.2.13 verwendet vier eigenständige öffentliche Kanaldeskriptoren für x86_64/ARM64 und GUI/Headless. Vor einer Installation prüft er mit seinem fest hinterlegten RSA-Vertrauensschlüssel den signierten Kanaldeskriptor, das signierte Release-Manifest, die SHA-256-Prüfsumme, Architektur, Variante und zulässige Version. **Gateway und Pairing sind für diese öffentliche Updateprüfung keine Voraussetzung.** Ein Owner-/Kundengateway kann getrennt davon für verwaltete Geräte eine bereits veröffentlichte Version freigeben oder zurückstellen; es darf weder den Linux-Client bauen noch als zwingende Paketquelle dienen. Die vier Kanalzeiger müssen bei jeder Latest-Veröffentlichung gemeinsam und geprüft aktiviert sein.
+Dieses Repository enthält öffentliche **Binärartefakte und Dokumentation**, nicht die privaten Signaturschlüssel. Das GitHub-Label **Latest** zeigt die öffentlich angebotene Version, ist aber **kein Signatur- oder Vertrauensbeweis**. Der Linux-Client 2.2.14 verwendet vier eigenständige öffentliche Kanaldeskriptoren für x86_64/ARM64 und GUI/Headless. Vor einer Installation prüft er mit seinem fest hinterlegten RSA-Vertrauensschlüssel den signierten Kanaldeskriptor, das signierte Release-Manifest, die SHA-256-Prüfsumme, Architektur, Variante und zulässige Version. **Gateway und Pairing sind für diese öffentliche Updateprüfung keine Voraussetzung.** Ein Owner-/Kundengateway kann getrennt davon für verwaltete Geräte eine bereits veröffentlichte Version freigeben oder zurückstellen; es darf weder den Linux-Client bauen noch als zwingende Paketquelle dienen. Die vier Kanalzeiger müssen bei jeder Latest-Veröffentlichung gemeinsam und geprüft aktiviert sein.
 
-**Hinweis zu Altmetadaten:** `channels/stable.json` beschreibt nur das historische **2.1.0-x86_64-GUI-Einzelformat**. Für 2.2.13 gelten stattdessen die vier separat RSA-signierten öffentlichen Linux-Kanäle. Bei Bestandsinstallationen 2.2.2/2.2.3 ist der einmalige signierte Installer-Übergang nötig, da deren alter Updater noch den bisherigen Gateway-Kanal verwendet. Details stehen in der [aktuellen Sicherheitsbeschreibung](docs/SICHERHEIT-2.2.13.md).
+**Hinweis zu Altmetadaten:** `channels/stable.json` beschreibt nur das historische **2.1.0-x86_64-GUI-Einzelformat**. Für 2.2.14 gelten stattdessen die vier separat RSA-signierten öffentlichen Linux-Kanäle. Bei Bestandsinstallationen 2.2.2/2.2.3 ist der einmalige signierte Installer-Übergang nötig, da deren alter Updater noch den bisherigen Gateway-Kanal verwendet. Details stehen in der [aktuellen Sicherheitsbeschreibung](docs/SICHERHEIT-2.2.14.md).
 
 Öffentliche Signaturidentität für Releaseprüfungen: RSA-Key-ID `mc-client-caf94007b07dc90b`. Dieses Repository enthält keine privaten Entwicklungsdateien oder Signierschlüssel.
 

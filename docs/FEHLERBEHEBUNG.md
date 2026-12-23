@@ -1,4 +1,14 @@
-# Linux 2.2.13 · Fehlerbehebung
+# Meilleur Fabric Commander Linux 2.2.14 · Fehlerbehebung
+
+## `fclient companion` wird nicht mehr erkannt
+
+Die Befehle `fclient companion` und `meilleur-client companion` und das Statusfeld `companion` sind seit
+2.2.14 entfernt. Skripte bitte anpassen.
+
+## Alte Befehle und Ausgaben fehlen im Verlauf
+
+2.2.14 entfernt ältere Einträge des Detail-Verlaufs einmal, weil dort Schlüssel lesbar gewesen sein
+können. Sie kommen auch durch ein Rollback nicht zurück. Die Aktivitätsliste bleibt erhalten.
 
 ## `fclient copy` bricht ab
 
@@ -26,7 +36,7 @@ frühere Einrichtung besteht noch. In dieser Version ist der einzige Weg ein
 Neuanfang: `fclient uninstall --purge`, danach den Client neu installieren.
 Dabei werden die Kopplung, der Zugang zur WebUI (Benutzer und Passwort) und
 alle lokalen Daten des Clients (`~/.local/state/meilleur-client`) gelöscht.
-Ein eigener Fabric Commander lässt sich ohne diesen Schritt neu koppeln:
+Ein eigener Meilleur Fabric Commander lässt sich ohne diesen Schritt neu koppeln:
 `fclient disconnect`, dann `fclient connect private --gateway https://<adresse>`.
 
 **Noch nicht eingerichtet?** Mit dem aktuellen Installer neu installieren;
@@ -35,23 +45,6 @@ ohne Option richtet er den Client für das gehostete Kundenkonto ein.
 **Einrichtung scheitert?** Die Meldung nennt die Ursache (Rechte, Adresse,
 DNS, TLS oder HTTP). `fclient status` und `fclient connection status` zeigen
 Ziel und Kopplungsstatus.
-
-## Linux 2.2.10 · Fehlerbehebung
-
-Bei Linux 2.2.7 zeigt `fclient connect` die Auswahl zwischen Hosted-Kundenkonto
-und privatem Gateway. `fclient connection status` gibt den aktuellen
-Zielstatus aus. Ist ein Gerät bereits gekoppelt, wird sein Ziel nicht
-automatisch überschrieben. Erst `fclient disconnect` und danach den
-neuen Gerätecode bestätigen. Wenn das Hosted-Kontoprofil fehlt, muss
-der offizielle Installer die passenden HTTPS-Origins bereitstellen.
-Die unabhängige Update-Suche verwendet den öffentlichen statischen
-GitHub-Katalog, nicht die anonyme GitHub-Release-API.
-
-## Hinweise aus früheren Linux-Versionen
-
-# Linux Client 2.2.5 · Fehlerbehebung
-
-[← README](../README.md) · [Installation](INSTALLATION.md) · [Sicherheit & Prüfsummen](SICHERHEIT-UND-KOMPATIBILITAET.md)
 
 ## `commander-client: command not found`
 
@@ -65,16 +58,10 @@ command -v commander-client
 
 Nach einem **In-Place-Update von 2.2.1 auf 2.2.5** kann der neue Name erst beim regulären Dienststart/Status ergänzt werden. Dann ggf. einmal `meilleur-client status` verwenden und `command -v commander-client` erneut prüfen. Nicht die systemd-Dienste oder State-Verzeichnisse manuell umbenennen.
 
-## `Updatequelle nicht erreichbar`, `manifest_configured=false`, HTTP 404
+## Updatequelle nicht erreichbar
 
-Ein GitHub-Release allein schaltet ein Update **nicht** frei. Das **gekoppelte Gateway** muss der exakt passenden CPU-Architektur und GUI-/Headless-Variante eine **signierte** Update-URL zuweisen:
-
-```bash
-commander-client status --json
-commander-client update --check --json
-```
-
-Gateway-URL, Geräteidentität, Plattform und Version prüfen. Nicht eigenmächtig den x64-GUI-Kanal in einen ARM64-Headless-Client eintragen, kein `--force`, keine Signaturprüfung umgehen. Bei alten Gateways die Kanalzuweisung vom Betreiber aktualisieren lassen.
+Updates kommen aus dem öffentlichen Katalog dieses Repositorys bei GitHub. Netz, Proxy und Uhrzeit prüfen,
+danach `commander-client update --check`. Keine Signaturprüfung umgehen, kein `--force`.
 
 ## `client is running without a managed lifecycle` / `systemctl --user` fehlgeschlagen
 
@@ -129,18 +116,13 @@ Den registrierten Client-Core prüfen, nicht einen noch offenen alten GUI-Prozes
 
 Bitte nur **bereinigte** Angaben: Distribution, `uname -m`, GUI/Headless, Clientversion, Gatewayversion soweit öffentlich, exakter reproduzierbarer Fehler und ob es beim Neuinstallieren oder signierten Update auftritt. `commander-client status --json` kann IDs und Umgebungsinformationen enthalten; vor dem Teilen personenbezogene Werte und Gerätemetadaten entfernen. **Nie** Kennwörter, Tokens, Einmalcodes, private CA-Schlüssel oder kompletter State.
 
-[Fehler melden](https://github.com/Meilleur-Tech/Meilleur-Commander/issues).
 
-
-## Linux 2.2.5: Hosted Headless / account_browser_unavailable
-
-commander-client status muss die Version 2.2.5 anzeigen. commander-client account connect liefert einen Code und eine Bestätigungsadresse, die auf einem anderen Gerät im Browser geöffnet werden. Der Headless-Server benötigt keinen Browser. Die private Gateway-Kopplung über commander-client setup bleibt ein eigener Weg. Für den Übergang von 2.2.4 ist der vorhandene signierte OTA-Kanal vorgesehen, nicht ein unsigniertes Archiv.
 
 ## Einrichtung wird mit „403“ oder „error code 1010“ abgelehnt
 
 Clients vor 2.2.10 senden bei der Einrichtung keine eigene Produktkennung,
 der gehostete Dienst lehnt sie dann ab. Auf 2.2.10 aktualisieren
 (`commander-client update --check`, danach `commander-client update`) oder
-2.2.10 neu installieren und die Einrichtung wiederholen. Meldet 2.2.10
+2.2.10 neu installieren und die Einrichtung wiederholen. Meldet der Client
 „enrollment rejected by gateway“, ist der Gerätecode ungültig, abgelaufen
 oder schon benutzt: einen neuen Code im Konto bzw. Gateway erzeugen.
