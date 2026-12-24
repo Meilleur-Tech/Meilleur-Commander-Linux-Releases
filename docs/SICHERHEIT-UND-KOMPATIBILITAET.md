@@ -1,14 +1,20 @@
-# Meilleur Fabric Commander Linux 2.2.14 · Sicherheit und Kompatibilität
+# Meilleur Fabric Commander Linux 2.2.15 · Sicherheit und Kompatibilität
 
-[← README](../README.md) · [Installation](INSTALLATION.md) · [Prüfsummen](SHA256SUMS-2.2.14.txt)
+[← README](../README.md) · [Installation](INSTALLATION.md) · [Prüfsummen](SHA256SUMS-2.2.15.txt)
 
 ## Signatur und Update
 
 - Die vier Pakete (x86_64 und ARM64, GUI und Headless) sind mit dem bestehenden RSA-Release-Schlüssel
   signiert, Key-ID `mc-client-caf94007b07dc90b`. Die Pakete werden beim Bau gegen feste Prüfsummen geprüft.
+- Zusätzlich liegen Sigstore-Signaturen des signierenden Workflows auf main bei. Ab 2.2.15 genügt beim Prüfen eines
+  Updates eine gültige Signatur, RSA oder signierender Workflow auf main; mehr Sicherheit gibt es erst, wenn RSA entfällt.
 - Vor einem Update prüft der Client signierten Kanal und Manifest, SHA-256, Architektur, Variante und Version.
 - Der private Schlüssel liegt nicht in diesem Repository und nicht in den Paketen.
 - Ein gekoppeltes Gerät wird nie still auf ein anderes Ziel umgestellt.
+
+## Trennen
+
+„Trennen“ meldet das Gerät im Kundenkonto ab. Ohne Netz geschieht das beim nächsten Verbinden.
 
 ## Lokaler Verlauf
 

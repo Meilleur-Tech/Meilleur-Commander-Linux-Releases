@@ -1,4 +1,4 @@
-# Installation und Betrieb · Meilleur Fabric Commander Linux 2.2.14
+# Installation und Betrieb · Meilleur Fabric Commander Linux 2.2.15
 
 [← README](../README.md) · [Aktueller Release](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/latest) · [Fehlerbehebung](FEHLERBEHEBUNG.md)
 
@@ -8,7 +8,7 @@
 - Ein normaler Linux-Benutzer mit eigenem Home-Verzeichnis und Schreibrechten in `~/.local`; **nicht** als `root` oder mit `sudo ./install.sh` installieren.
 - Für GUI: funktionierende Desktop-/Grafikumgebung (z. B. GNOME/KDE) mit erforderlichen Display-, Grafik-, Font- und D-Bus-Bibliotheken.
 - Für Headless: keine Qt- oder Desktop-Bibliotheken nötig; für den dauerhaften Hintergrundbetrieb ist ein **systemd-User-Dienst** vorgesehen. Ein Server ohne passenden systemd-Benutzerdienst ist nicht automatisch freigegeben.
-- Für private Gateway-Kopplung: erreichbarer HTTPS-Gateway mit aktivem Geräte-Pairing. Für Hosted CTRL: Kontoanmeldung per commander-client account connect mit Bestätigung auf einem anderen Browsergerät. Native signierte Linux-Updates benötigen keine laufende Gateway-Instanz. Bei einer privaten CA muss deren Fingerabdruck vorher durch den Administrator geprüft und das Systemvertrauen korrekt eingerichtet sein.
+- Für private Gateway-Kopplung: erreichbarer HTTPS-Gateway mit aktivem Geräte-Pairing. Für Hosted CTRL: Kontoanmeldung per `fclient connect` mit Bestätigung auf einem anderen Browsergerät. Native signierte Linux-Updates benötigen keine laufende Gateway-Instanz. Bei einer privaten CA muss deren Fingerabdruck vorher durch den Administrator geprüft und das Systemvertrauen korrekt eingerichtet sein.
 - Für die Headless-LAN-WebUI einen privaten IP-Zugang und einen Browser, mit dem das lokale TLS-Zertifikat anhand seines ausgegebenen SHA-256-Fingerabdrucks geprüft werden kann.
 
 Architektur:
@@ -21,19 +21,19 @@ uname -m
 
 ## Neue Installation
 
-**Ziel wählen:** `./install.sh` ohne Option richtet den Client für das gehostete Kundenkonto ein; verbinden mit `fclient connect hosted` (Headless: Bestätigungsadresse und Code auf einem anderen Gerät im Browser öffnen) oder im GUI. Für einen eigenen Meilleur Fabric Commander (Unternehmen) `./install.sh --gateway https://<adresse>` oder später `fclient connect private --gateway https://<adresse>`; dafür ist auch der unten beschriebene Weg mit `commander-client setup` gedacht.
+**Ziel wählen:** `./install.sh` ohne Option richtet den Client für das gehostete Kundenkonto ein; verbinden mit `fclient connect` (Headless: Bestätigungsadresse und Code auf einem anderen Gerät im Browser öffnen) oder im GUI. Für einen eigenen Meilleur Fabric Commander (Unternehmen) `./install.sh --gateway https://<adresse>` oder später `fclient connect private --gateway https://<adresse>`.
 
 ### Variante A: x86_64 Headless (Server)
 
-1. Im [Release 2.2.14](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.14) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.14.tar.gz` herunterladen.
-2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.2.14.txt) prüfen.
+1. Im [Release 2.2.15](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.15) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.15.tar.gz` herunterladen.
+2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.2.15.txt) prüfen.
 3. Als normaler Benutzer:
 
 ```bash
 cd ~/Downloads
-sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.14.tar.gz
-tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.14.tar.gz
-cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.14
+sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.15.tar.gz
+tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.15.tar.gz
+cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.15
 ./install.sh
 ```
 
@@ -42,29 +42,29 @@ Der Installer enthält den nativen Core, die Headless-WebUI, die geprüften Clie
 Anschließend ein **neues Terminal** öffnen (in einer alten Bash-Sitzung alternativ `source ~/.bashrc`) und ausführen:
 
 ```bash
-commander-client setup
-commander-client status
-commander-client web status
+fclient connect
+fclient status
+fclient web status
 ```
 
-Der Setup-Dialog fragt die Gateway-HTTPS-Adresse ab. Nach Anforderung des Gerätecodes den angezeigten Freigabelink im Browser öffnen und die Kopplung dort bestätigen. Das Gerät ist erst fertig eingerichtet, wenn `commander-client status` die bestätigte Verbindung zeigt. Die WebUI gibt ihre LAN-HTTPS-Adresse, den TLS-Zertifikatsfingerabdruck und den initialen Zugang beim lokalen Setup aus. Beim ersten Weblogin den einmaligen Aktivierungscode und danach ein eigenes Passwort verwenden.
+Den angezeigten Freigabelink im Browser öffnen und die Kopplung dort bestätigen. Das Gerät ist erst fertig eingerichtet, wenn `fclient status` die bestätigte Verbindung zeigt. Die WebUI gibt ihre LAN-HTTPS-Adresse, den TLS-Zertifikatsfingerabdruck und den initialen Zugang beim lokalen Setup aus. Beim ersten Weblogin den einmaligen Aktivierungscode und danach ein eigenes Passwort verwenden.
 
 **Sicherheitsregel:** WebUI-Zugang, Aktivierungscode und Zertifikatsfingerabdruck niemals in öffentliche Issues oder Screenshots mit Geheimnissen übernehmen.
 
 ### Variante B: x86_64 GUI (Desktop)
 
-Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.14.tar.gz` laden und prüfen. Dann:
+Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.15.tar.gz` laden und prüfen. Dann:
 
 ```bash
 cd ~/Downloads
-tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.14.tar.gz
-cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.14
+tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.15.tar.gz
+cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.15
 ./install.sh --background on --tray on
-commander-client status
+fclient status
 ~/.local/bin/meilleur-commander-client
 ```
 
-Der grafische Launcher heißt weiterhin `meilleur-commander-client`; **der neue allgemeine CLI-Befehl heißt `commander-client`**. Fehlt ein kompatibler GNOME-AppIndicator/KStatusNotifier, startet die Anwendung sichtbar statt unsichtbar im Tray zu verschwinden. Für GNOME/Wayland ggf. die AppIndicator-Erweiterung einschalten und neu anmelden. GUI und Headless nicht unter derselben lokalen Client-Identität parallel gegen unterschiedliche Gateways betreiben; bei getrennten Testzielen unterschiedliche Linux-Benutzer verwenden.
+Der grafische Launcher heißt weiterhin `meilleur-commander-client`; **der Befehl im Terminal heißt `fclient`**. Fehlt ein kompatibler GNOME-AppIndicator/KStatusNotifier, startet die Anwendung sichtbar statt unsichtbar im Tray zu verschwinden. Für GNOME/Wayland ggf. die AppIndicator-Erweiterung einschalten und neu anmelden. GUI und Headless nicht unter derselben lokalen Client-Identität parallel gegen unterschiedliche Gateways betreiben; bei getrennten Testzielen unterschiedliche Linux-Benutzer verwenden.
 
 ### ARM64
 
@@ -75,21 +75,24 @@ Genau dieselben Schritte, aber jeweils `arm64` im Archivnamen verwenden und die 
 Keine neue Installation nötig. Der Client holt das signierte Update über den öffentlichen Linux-Kanal:
 
 ```bash
-commander-client update --check
-commander-client update
-commander-client status
+fclient update --check
+fclient update
+fclient status
 ```
 
-Geräte-ID, Kopplung und Freigaben bleiben erhalten. **Bitte alle Geräte auf 2.2.14 bringen, das nächste
-Update setzt es voraus.**
+Geräte-ID, Kopplung und Freigaben bleiben erhalten. Das Update geht von 2.2.13 und 2.2.14 aus. **Danach den Rechner
+einmal neu starten**, wenn du die Weboberfläche oder das Fenster benutzt; sonst läuft dort noch die alte Version.
+
+Wird `fclient` auf dem Server über einen gemeinsamen Befehl für Administratoren benutzt, danach einmal aus dem neuen
+Paket ausführen: `sudo ./install-fclient-admin.sh --owner <Dienstkonto>`.
 
 ### Rollback
 
 Falls die zuvor installierte Version noch vorhanden ist:
 
 ```bash
-commander-client rollback
-commander-client status
+fclient rollback
+fclient status
 ```
 
 Wenn zurück auf einen Stand vor 2.2.7 gewechselt wird, kann der alte Befehl `meilleur-client` als sichere Alternative weiterverwendet werden.
@@ -97,9 +100,9 @@ Wenn zurück auf einen Stand vor 2.2.7 gewechselt wird, kann der alte Befehl `me
 ### JSON für Skripte
 
 ```bash
-commander-client status --json
-commander-client update --check --json
-commander-client update --json
+fclient status --json
+fclient update --check --json
+fclient update --json
 ```
 
 Interaktive Terminals zeigen eine lesbare Statusbox; umgeleitete Standardausgaben sind weiterhin maschinenlesbar. Beim Verarbeiten in Automationen dennoch Fehlercode und Felder prüfen.
@@ -107,13 +110,13 @@ Interaktive Terminals zeigen eine lesbare Statusbox; umgeleitete Standardausgabe
 ## Hintergrunddienst und WebUI
 
 ```bash
-commander-client web status
-commander-client web on
-commander-client web off
-commander-client web port set 8999
-commander-client web bind set lan
-commander-client web bind set local
-commander-client web password reset
+fclient web status
+fclient web on
+fclient web off
+fclient web port set 8999
+fclient web bind set lan
+fclient web bind set local
+fclient web password reset
 ```
 
 Die WebUI läuft über **HTTPS im lokalen Netz**. Keine pauschale Internet-Portweiterleitung aktivieren. Bei Zertifikatswarnungen zuerst die Fingerabdruck-Identität aus der lokalen Installations-/Statusausgabe prüfen. Die Bridge und der Headless-Webserver können unabhängig verwaltet werden. Der Installer richtet passende Dienste im **Benutzerkontext** ein; die systemd-Units behalten aus Kompatibilitätsgründen den Präfix `meilleur-client`.
@@ -122,17 +125,19 @@ Wenn `systemctl --user` aus einer administrativen Fremdsitzung keine User-Bus-Ve
 
 ## Deinstallation
 
+Vorher einmal `fclient disconnect` ausführen, dann ist das Gerät auch im Konto abgemeldet.
+
 Für diese `.tar.gz`-Installation:
 
 ```bash
-commander-client uninstall
+fclient uninstall
 # Nur wenn wirklich auch Kopplung, Konfiguration und geheime Clientdaten gelöscht werden sollen:
-commander-client uninstall --purge
+fclient uninstall --purge
 ```
 
-Ohne `--purge` bleiben die lokalen Benutzer-/Kopplungsdaten erhalten. Nach einer `--purge`-Entfernung ist eine erneute Gerätefreigabe erforderlich. Nicht mit älteren separaten `.deb`-Preview-Installationen verwechseln: Die hier beschriebenen **2.2.14-Assets sind TAR.GZ und signierte Update-ZIPs, keine .deb-Dateien**.
+Ohne `--purge` bleiben die lokalen Benutzer-/Kopplungsdaten erhalten. Nach einer `--purge`-Entfernung ist eine erneute Gerätefreigabe erforderlich. Nicht mit älteren separaten `.deb`-Preview-Installationen verwechseln: Die hier beschriebenen **2.2.15-Assets sind TAR.GZ und signierte Update-ZIPs, keine .deb-Dateien**.
 
 ## Hosted-Konto ohne lokalen Browser
 
-Auf einem Headless-Server `commander-client account connect` starten, die angezeigte Adresse auf einem
+Auf einem Headless-Server `fclient connect` starten, die angezeigte Adresse auf einem
 anderen Gerät im Browser öffnen und den einmaligen Code bestätigen.
