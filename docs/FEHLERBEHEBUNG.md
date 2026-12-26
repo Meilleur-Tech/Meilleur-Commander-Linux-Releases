@@ -1,19 +1,35 @@
-# Meilleur Fabric Commander Linux 2.2.15 · Fehlerbehebung
+# Meilleur Fabric Commander Linux 2.3.0 · Fehlerbehebung
 
 ## Nach dem Update sieht die Weboberfläche oder das Fenster aus wie vorher
 
-Dort läuft noch die alte Version. Den Rechner einmal neu starten. Für die Weboberfläche genügt auch
-`systemctl --user restart meilleur-client-web.service`.
+Die Web-Verwaltung läuft nach einem Update mit dem neuen Programm, dort meldest du dich neu an. War der
+Hintergrunddienst gestoppt: `systemctl --user restart meilleur-client-web.service`. Ein noch offenes Fenster einmal
+neu starten.
+
+## Der Dienst ist nach einem Update oder Rollback aus
+
+Wurde `fclient update` oder `fclient rollback` von einem Befehl der KI gestartet, beendet sich der Dienst dabei und kommt
+nicht von selbst zurück. Einschalten: `systemctl --user start meilleur-client.service`. Update und Rollback selbst im
+Terminal, in der Weboberfläche oder am eigenen Gateway starten.
+
+## Nach der Installation von Hand läuft noch die alte Version
+
+Wurde 2.3.0 über einen laufenden Client installiert, einmal `fclient restart` ausführen.
+
+## `status` sagt „Verbunden“, aber das Gerät ist nicht erreichbar
+
+`status` erkennt nicht immer, dass der Hintergrunddienst aus ist, zum Beispiel nach Entfernen ohne `--purge` und
+`./install.sh --non-interactive`. Prüfen: `systemctl --user is-active meilleur-client.service`. Einschalten:
+`systemctl --user enable --now meilleur-client.service`; nach etwa einer halben Minute ist das Gerät wieder verbunden.
+
+## Eigene XDG-Ordner
+
+Wurde der Client mit eigenen `XDG_…`-Ordnern installiert, beim Entfernen dieselben Werte setzen.
 
 ## Anmeldung abgebrochen oder Antwort verloren
 
 Nach einer abgebrochenen Anmeldung einfach neu verbinden: `fclient connect`. Ging die Antwort verloren und der Client
 meldet eine offene Anmeldung: `fclient account cancel --confirm`, danach neu verbinden.
-
-## `fclient companion` wird nicht mehr erkannt
-
-Die Befehle `fclient companion` und `meilleur-client companion` und das Statusfeld `companion` sind seit
-2.2.14 entfernt. Skripte bitte anpassen.
 
 ## Alte Befehle und Ausgaben fehlen im Verlauf
 
@@ -53,6 +69,11 @@ ohne Option richtet er den Client für das gehostete Kundenkonto ein.
 DNS, TLS oder HTTP). `fclient status` und `fclient connection status` zeigen
 Ziel und Kopplungsstatus.
 
+## `local_access_ai_widening_refused`
+
+Ein von der KI gestarteter Befehl wollte die Freigabe erweitern. Die Freigabe selbst ändern, in einem neu geöffneten
+eigenen Terminal.
+
 ## `fclient: command not found`
 
 Der Installer legt den Befehl unter `~/.local/bin/fclient` an. Ein bereits geöffnetes Terminal kennt den Pfad noch nicht.
@@ -64,7 +85,7 @@ command -v fclient
 ```
 
 Lag dort schon ein fremdes Programm namens `fclient`, bleibt es erhalten. Dann heißt der Befehl `commander-client`.
-Die Hinweise im Programm nennen noch diesen Namen; beide Befehle tun dasselbe.
+Die Hinweise im Programm nennen dann `~/.local/bin/commander-client`; beide Befehle tun dasselbe.
 
 ## Updatequelle nicht erreichbar
 

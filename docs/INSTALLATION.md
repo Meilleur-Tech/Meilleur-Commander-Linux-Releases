@@ -1,4 +1,4 @@
-# Installation und Betrieb · Meilleur Fabric Commander Linux 2.2.15
+# Installation und Betrieb · Meilleur Fabric Commander Linux 2.3.0
 
 [← README](../README.md) · [Aktueller Release](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/latest) · [Fehlerbehebung](FEHLERBEHEBUNG.md)
 
@@ -25,15 +25,15 @@ uname -m
 
 ### Variante A: x86_64 Headless (Server)
 
-1. Im [Release 2.2.15](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.2.15) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.15.tar.gz` herunterladen.
-2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.2.15.txt) prüfen.
+1. Im [Release 2.3.0](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.3.0) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.0.tar.gz` herunterladen.
+2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.3.0.txt) prüfen.
 3. Als normaler Benutzer:
 
 ```bash
 cd ~/Downloads
-sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.15.tar.gz
-tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.15.tar.gz
-cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.2.15
+sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.0.tar.gz
+tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.0.tar.gz
+cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.0
 ./install.sh
 ```
 
@@ -47,18 +47,19 @@ fclient status
 fclient web status
 ```
 
-Den angezeigten Freigabelink im Browser öffnen und die Kopplung dort bestätigen. Das Gerät ist erst fertig eingerichtet, wenn `fclient status` die bestätigte Verbindung zeigt. Die WebUI gibt ihre LAN-HTTPS-Adresse, den TLS-Zertifikatsfingerabdruck und den initialen Zugang beim lokalen Setup aus. Beim ersten Weblogin den einmaligen Aktivierungscode und danach ein eigenes Passwort verwenden.
+Den angezeigten Freigabelink im Browser öffnen und die Kopplung dort bestätigen. Das Gerät ist erst fertig eingerichtet, wenn `fclient status` die bestätigte Verbindung zeigt. Beim Kundenkonto ist nach der Anmeldung noch nichts freigegeben: `fclient permissions approve --level status`
+gibt nur den Status frei, `--level full` auch Dateien und Befehle. Die WebUI gibt ihre LAN-HTTPS-Adresse, den TLS-Zertifikatsfingerabdruck und den initialen Zugang beim lokalen Setup aus. Beim ersten Weblogin den einmaligen Aktivierungscode und danach ein eigenes Passwort verwenden.
 
 **Sicherheitsregel:** WebUI-Zugang, Aktivierungscode und Zertifikatsfingerabdruck niemals in öffentliche Issues oder Screenshots mit Geheimnissen übernehmen.
 
 ### Variante B: x86_64 GUI (Desktop)
 
-Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.15.tar.gz` laden und prüfen. Dann:
+Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.3.0.tar.gz` laden und prüfen. Dann:
 
 ```bash
 cd ~/Downloads
-tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.15.tar.gz
-cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.2.15
+tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.3.0.tar.gz
+cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.3.0
 ./install.sh --background on --tray on
 fclient status
 ~/.local/bin/meilleur-commander-client
@@ -80,8 +81,8 @@ fclient update
 fclient status
 ```
 
-Geräte-ID, Kopplung und Freigaben bleiben erhalten. Das Update geht von 2.2.13 und 2.2.14 aus. **Danach den Rechner
-einmal neu starten**, wenn du die Weboberfläche oder das Fenster benutzt; sonst läuft dort noch die alte Version.
+Geräte-ID, Kopplung und Freigaben bleiben erhalten. Das Update geht von 2.2.14 und 2.2.15 aus. Die Web-Verwaltung läuft
+danach mit dem neuen Programm, dort meldest du dich neu an; ein noch offenes Fenster einmal neu starten.
 
 Wird `fclient` auf dem Server über einen gemeinsamen Befehl für Administratoren benutzt, danach einmal aus dem neuen
 Paket ausführen: `sudo ./install-fclient-admin.sh --owner <Dienstkonto>`.
@@ -135,7 +136,7 @@ fclient uninstall
 fclient uninstall --purge
 ```
 
-Ohne `--purge` bleiben die lokalen Benutzer-/Kopplungsdaten erhalten. Nach einer `--purge`-Entfernung ist eine erneute Gerätefreigabe erforderlich. Nicht mit älteren separaten `.deb`-Preview-Installationen verwechseln: Die hier beschriebenen **2.2.15-Assets sind TAR.GZ und signierte Update-ZIPs, keine .deb-Dateien**.
+Ohne `--purge` bleiben die lokalen Benutzer-/Kopplungsdaten erhalten. Nach einer `--purge`-Entfernung ist eine erneute Gerätefreigabe erforderlich. Nicht mit älteren separaten `.deb`-Preview-Installationen verwechseln: Die hier beschriebenen **2.3.0-Assets sind TAR.GZ und signierte Update-ZIPs, keine .deb-Dateien**.
 
 ## Hosted-Konto ohne lokalen Browser
 

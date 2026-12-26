@@ -1,6 +1,6 @@
-# Meilleur Fabric Commander Linux 2.2.15 · Sicherheit und Kompatibilität
+# Meilleur Fabric Commander Linux 2.3.0 · Sicherheit und Kompatibilität
 
-[← README](../README.md) · [Installation](INSTALLATION.md) · [Prüfsummen](SHA256SUMS-2.2.15.txt)
+[← README](../README.md) · [Installation](INSTALLATION.md) · [Prüfsummen](SHA256SUMS-2.3.0.txt)
 
 ## Signatur und Update
 
@@ -15,6 +15,12 @@
 ## Trennen
 
 „Trennen“ meldet das Gerät im Kundenkonto ab. Ohne Netz geschieht das beim nächsten Verbinden.
+
+## Freigaben
+
+Beim Kundenkonto ist nach der Anmeldung nichts freigegeben, bis du es freigibst. Versucht ein von der KI gestarteter
+Befehl, die Freigabe zu erweitern, wird das abgelehnt; Entziehen geht weiter. Das schützt gegen den direkten Weg, nicht
+gegen Absicht: Wer Befehle oder Dateien auf dem ganzen Rechner freigibt, gibt die Rechte des Benutzerkontos.
 
 ## Lokaler Verlauf
 
