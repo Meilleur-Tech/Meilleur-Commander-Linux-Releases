@@ -1,4 +1,4 @@
-# Installation und Betrieb · Meilleur Fabric Commander Linux 2.3.0
+# Installation und Betrieb · Meilleur Fabric Commander Linux 2.3.1
 
 [← README](../README.md) · [Aktueller Release](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/latest) · [Fehlerbehebung](FEHLERBEHEBUNG.md)
 
@@ -9,7 +9,7 @@
 - Für GUI: funktionierende Desktop-/Grafikumgebung (z. B. GNOME/KDE) mit erforderlichen Display-, Grafik-, Font- und D-Bus-Bibliotheken.
 - Für Headless: keine Qt- oder Desktop-Bibliotheken nötig; für den dauerhaften Hintergrundbetrieb ist ein **systemd-User-Dienst** vorgesehen. Ein Server ohne passenden systemd-Benutzerdienst ist nicht automatisch freigegeben.
 - Für private Gateway-Kopplung: erreichbarer HTTPS-Gateway mit aktivem Geräte-Pairing. Für Hosted CTRL: Kontoanmeldung per `fclient connect` mit Bestätigung auf einem anderen Browsergerät. Native signierte Linux-Updates benötigen keine laufende Gateway-Instanz. Bei einer privaten CA muss deren Fingerabdruck vorher durch den Administrator geprüft und das Systemvertrauen korrekt eingerichtet sein.
-- Für die Headless-LAN-WebUI einen privaten IP-Zugang und einen Browser, mit dem das lokale TLS-Zertifikat anhand seines ausgegebenen SHA-256-Fingerabdrucks geprüft werden kann.
+- Für die Headless-LAN-WebUI einen privaten IP-Zugang und einen Browser, mit dem das lokale TLS-Zertifikat anhand seines ausgegebenen SHA-256-Fingerabdrucks geprüft werden kann. Beim ersten Einrichten muss das Programm `openssl` installiert sein.
 
 Architektur:
 
@@ -25,15 +25,15 @@ uname -m
 
 ### Variante A: x86_64 Headless (Server)
 
-1. Im [Release 2.3.0](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.3.0) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.0.tar.gz` herunterladen.
-2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.3.0.txt) prüfen.
+1. Im [Release 2.3.1](https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/tag/linux-client-v2.3.1) die Datei `Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.1.tar.gz` herunterladen.
+2. SHA-256 gegen die [offizielle Dateiliste](SHA256SUMS-2.3.1.txt) prüfen.
 3. Als normaler Benutzer:
 
 ```bash
 cd ~/Downloads
-sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.0.tar.gz
-tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.0.tar.gz
-cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.0
+sha256sum Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.1.tar.gz
+tar -xzf Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.1.tar.gz
+cd Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.1
 ./install.sh
 ```
 
@@ -54,12 +54,12 @@ gibt nur den Status frei, `--level full` auch Dateien und Befehle. Die WebUI gib
 
 ### Variante B: x86_64 GUI (Desktop)
 
-Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.3.0.tar.gz` laden und prüfen. Dann:
+Die Datei `Meilleur-Commander-Client-Linux-GUI-x86_64-2.3.1.tar.gz` laden und prüfen. Dann:
 
 ```bash
 cd ~/Downloads
-tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.3.0.tar.gz
-cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.3.0
+tar -xzf Meilleur-Commander-Client-Linux-GUI-x86_64-2.3.1.tar.gz
+cd Meilleur-Commander-Client-Linux-GUI-x86_64-2.3.1
 ./install.sh --background on --tray on
 fclient status
 ~/.local/bin/meilleur-commander-client
@@ -73,7 +73,7 @@ Genau dieselben Schritte, aber jeweils `arm64` im Archivnamen verwenden und die 
 
 ## Bestehenden Client aktualisieren
 
-Keine neue Installation nötig. Der Client holt das signierte Update über den öffentlichen Linux-Kanal:
+Keine neue Installation nötig. Der Client holt das signierte Update über den öffentlichen Linux-Kanal. Dieses Update nicht als Befehl über die Verbindung starten.
 
 ```bash
 fclient update --check
@@ -81,7 +81,7 @@ fclient update
 fclient status
 ```
 
-Geräte-ID, Kopplung und Freigaben bleiben erhalten. Das Update geht von 2.2.14 und 2.2.15 aus. Die Web-Verwaltung läuft
+Geräte-ID, Kopplung und Freigaben bleiben erhalten. Das Update geht von 2.3.0 aus; ältere Versionen neu installieren. Die Web-Verwaltung läuft
 danach mit dem neuen Programm, dort meldest du dich neu an; ein noch offenes Fenster einmal neu starten.
 
 Wird `fclient` auf dem Server über einen gemeinsamen Befehl für Administratoren benutzt, danach einmal aus dem neuen
@@ -95,8 +95,6 @@ Falls die zuvor installierte Version noch vorhanden ist:
 fclient rollback
 fclient status
 ```
-
-Wenn zurück auf einen Stand vor 2.2.7 gewechselt wird, kann der alte Befehl `meilleur-client` als sichere Alternative weiterverwendet werden.
 
 ### JSON für Skripte
 
@@ -126,7 +124,9 @@ Wenn `systemctl --user` aus einer administrativen Fremdsitzung keine User-Bus-Ve
 
 ## Deinstallation
 
-Vorher einmal `fclient disconnect` ausführen, dann ist das Gerät auch im Konto abgemeldet.
+`fclient uninstall` im Terminal fragt bei einem Gerät mit Konto, ob es auch aus dem Konto abgemeldet werden soll;
+vorgewählt ist Nein. „Ja“ löscht auch die Daten des Clients auf dem Gerät. Ohne Terminal wird nicht gefragt und nicht
+abgemeldet. Gelingt das Abmelden nicht, etwa ohne Netz, wird trotzdem entfernt; ein Hinweis sagt, dass das Gerät im Konto noch einen Platz belegt und im Portal deaktiviert werden kann.
 
 Für diese `.tar.gz`-Installation:
 
@@ -136,7 +136,7 @@ fclient uninstall
 fclient uninstall --purge
 ```
 
-Ohne `--purge` bleiben die lokalen Benutzer-/Kopplungsdaten erhalten. Nach einer `--purge`-Entfernung ist eine erneute Gerätefreigabe erforderlich. Nicht mit älteren separaten `.deb`-Preview-Installationen verwechseln: Die hier beschriebenen **2.3.0-Assets sind TAR.GZ und signierte Update-ZIPs, keine .deb-Dateien**.
+Ohne „Ja“ und ohne `--purge` bleiben die lokalen Benutzer-/Kopplungsdaten erhalten. Nach einer `--purge`-Entfernung ist eine erneute Gerätefreigabe erforderlich. Nicht mit älteren separaten `.deb`-Preview-Installationen verwechseln: Die hier beschriebenen **2.3.1-Assets sind TAR.GZ und signierte Update-ZIPs, keine .deb-Dateien**.
 
 ## Hosted-Konto ohne lokalen Browser
 

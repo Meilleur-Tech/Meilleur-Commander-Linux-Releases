@@ -1,6 +1,6 @@
-# Meilleur Fabric Commander Linux 2.3.0 · Sicherheit und Kompatibilität
+# Meilleur Fabric Commander Linux 2.3.1 · Sicherheit und Kompatibilität
 
-[← README](../README.md) · [Installation](INSTALLATION.md) · [Prüfsummen](SHA256SUMS-2.3.0.txt)
+[← README](../README.md) · [Installation](INSTALLATION.md) · [Prüfsummen](SHA256SUMS-2.3.1.txt)
 
 ## Signatur und Update
 
@@ -26,7 +26,7 @@ gegen Absicht: Wer Befehle oder Dateien auf dem ganzen Rechner freigibt, gibt di
 
 Der Client speichert Befehle und Ausgaben nur auf dem Gerät. Erkannte Passwörter und Schlüssel werden
 geschwärzt; die Erkennung arbeitet mit Mustern und kann manches übersehen. `fclient desktop logs off` speichert
-keine neuen Befehle und Ausgaben, `fclient desktop logs clear` löscht den Verlauf.
+keine neuen Befehle und Ausgaben und hält auch nicht mehr fest, welches Werkzeug wann lief. `fclient desktop logs clear` löscht den Verlauf.
 
 ## Unterstützte Systeme und Einschränkungen
 

@@ -1,30 +1,10 @@
-# Meilleur Fabric Commander Linux 2.3.0 · Fehlerbehebung
+# Meilleur Fabric Commander Linux 2.3.1 · Fehlerbehebung
 
 ## Nach dem Update sieht die Weboberfläche oder das Fenster aus wie vorher
 
 Die Web-Verwaltung läuft nach einem Update mit dem neuen Programm, dort meldest du dich neu an. War der
 Hintergrunddienst gestoppt: `systemctl --user restart meilleur-client-web.service`. Ein noch offenes Fenster einmal
 neu starten.
-
-## Der Dienst ist nach einem Update oder Rollback aus
-
-Wurde `fclient update` oder `fclient rollback` von einem Befehl der KI gestartet, beendet sich der Dienst dabei und kommt
-nicht von selbst zurück. Einschalten: `systemctl --user start meilleur-client.service`. Update und Rollback selbst im
-Terminal, in der Weboberfläche oder am eigenen Gateway starten.
-
-## Nach der Installation von Hand läuft noch die alte Version
-
-Wurde 2.3.0 über einen laufenden Client installiert, einmal `fclient restart` ausführen.
-
-## `status` sagt „Verbunden“, aber das Gerät ist nicht erreichbar
-
-`status` erkennt nicht immer, dass der Hintergrunddienst aus ist, zum Beispiel nach Entfernen ohne `--purge` und
-`./install.sh --non-interactive`. Prüfen: `systemctl --user is-active meilleur-client.service`. Einschalten:
-`systemctl --user enable --now meilleur-client.service`; nach etwa einer halben Minute ist das Gerät wieder verbunden.
-
-## Eigene XDG-Ordner
-
-Wurde der Client mit eigenen `XDG_…`-Ordnern installiert, beim Entfernen dieselben Werte setzen.
 
 ## Anmeldung abgebrochen oder Antwort verloren
 
@@ -86,6 +66,14 @@ command -v fclient
 
 Lag dort schon ein fremdes Programm namens `fclient`, bleibt es erhalten. Dann heißt der Befehl `commander-client`.
 Die Hinweise im Programm nennen dann `~/.local/bin/commander-client`; beide Befehle tun dasselbe.
+
+## Gerät abgewiesen
+
+Der Dienst bleibt an und fragt etwa einmal je Minute. Wurde das Gerät im Kundenkonto deaktiviert, sagt `fclient status`, dass es gesperrt ist; sonst meldet es die Ablehnung und was zu tun ist.
+
+## Update abgelehnt
+
+Nach `fclient update --check`, in der App und in der Web-Verwaltung sagt die Meldung, dass nichts installiert wurde und was zu tun ist.
 
 ## Updatequelle nicht erreichbar
 
