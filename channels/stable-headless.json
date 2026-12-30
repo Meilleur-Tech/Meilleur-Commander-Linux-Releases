@@ -5,17 +5,17 @@
   "release": {
     "arch": "x86_64",
     "artifact_source": {
-      "client_build": "sha256:b148ff43a20ecdeefa10c94bab77693c0d4798380a097d3aa842214a7498f7ec",
-      "client_version": "2.3.0",
+      "client_build": "sha256:6b368763528995c04fb4da8c03b17c5143e1d8defdbb9547b25228cc1d7cd06e",
+      "client_version": "2.3.1",
       "schema": "meilleur-client-release-artifact-source/v1",
-      "sha256": "b6aa239b8a8e747124e92bd12e854c1c79263fcd1496fb77ee873e6001bc09d7",
-      "source_commit": "8704988bfb28e5459efbb2fbfde27417b224e17a",
-      "url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.3.0/Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.0.zip",
+      "sha256": "c914f68c5c8fd9c84fe86819978805da3cba80c9c4c118d4eb9dac68e35ea4a6",
+      "source_commit": "50587c4d718a5c38903d0e6737b1ab762fa09855",
+      "url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.3.1/Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.1.zip",
       "version": 1
     },
-    "asset_size_bytes": 50927652,
-    "asset_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.3.0/Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.0.zip",
-    "client_build": "sha256:b148ff43a20ecdeefa10c94bab77693c0d4798380a097d3aa842214a7498f7ec",
+    "asset_size_bytes": 73758869,
+    "asset_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Linux-Releases/releases/download/linux-client-v2.3.1/Meilleur-Commander-Client-Linux-HEADLESS-x86_64-2.3.1.zip",
+    "client_build": "sha256:6b368763528995c04fb4da8c03b17c5143e1d8defdbb9547b25228cc1d7cd06e",
     "compatibility": {
       "bridge_protocol": {
         "maximum": 1,
@@ -29,8 +29,8 @@
     "manifest": {
       "arch": "x86_64",
       "artifact": "package.zip",
-      "client_build": "sha256:b148ff43a20ecdeefa10c94bab77693c0d4798380a097d3aa842214a7498f7ec",
-      "client_version": "2.3.0",
+      "client_build": "sha256:6b368763528995c04fb4da8c03b17c5143e1d8defdbb9547b25228cc1d7cd06e",
+      "client_version": "2.3.1",
       "compatibility": {
         "bridge_protocol": {
           "maximum": 1,
@@ -43,22 +43,22 @@
       },
       "os": "linux",
       "schema": "meilleur-client-release/v2",
-      "sha256": "b6aa239b8a8e747124e92bd12e854c1c79263fcd1496fb77ee873e6001bc09d7",
+      "sha256": "c914f68c5c8fd9c84fe86819978805da3cba80c9c4c118d4eb9dac68e35ea4a6",
       "signature": {
         "algorithm": "rsa-sha256",
         "key_id": "mc-client-caf94007b07dc90b",
-        "value": "Fo1Mcg4vI+o1l57WoOUJMjPi2d3+fP2DOTxVAMplDHHAVFbsjROzxN+h+1Y98Yih3nTSxVobRh+1FbIGv7DzHQWPh/iAOzoq3AsQsoyIStd6729sG0FP/n4Msg0t1WZ7muvzx24jxkEiLcrWg/E9bQ9nNn4x1r5fvxiUOJWcVLKhS2X04riyj3CrNHqT6y8oaL0bTyyrWOrnZJVe30diTT9dh3CnxeSlBw1Ws31Bw9Np/+5d/ldARm80TSC94A2TgGgb8R/MEu/SquG6oZ5k5thRD7yaat08E+qBwkXZ/V2HEp5GXeaWAR67UPF0ykYLoAtBrMBHFZhmPgjxQ/JtbIbpHYjE2Z9gplbq2DCIr3aq6HovRSYbXkNtKTNH0x7Fcm6LpmhopwnmLJ8sRRFA4bU5XxX8LopL1fwbmI6pfGa9v2FZISRSwXPSZIEIIYGA2hgu9GFezeXbUMuzI+KR3na9upe5p/AkdzR+9yFKPRnBw2TBJ4RvnqVeHtAp5GtY"
+        "value": "Pd9eyQZg3QXGYUkQaADnwgZMI5pM2I++AGbo8K8n43FLzaR/kW97tV21Ne/DXbPzpj+SueSpETjpIPjlIH5bRQRZBoBAX1BddypNgTzpHnVjiVol4T8t+r4hBOr1Q+EJpOnM0aK60kdcbjScnAFpcUCnVFH3/3m9f+fB2PYaepRIfBKlg8EFsOYrALeZA+ZVezYUSGTe+lMwy0KPQ0qpNKaA0c14tcnUDLlMda802A5YHXCETQ1B+JN/Wg5IHXrqjXkbosADaNFgjW3vdx5mEKwg30r7nLeYZvCI9xgnQXi5WcC8D/DwFqF05rPuYkVOd1tjh5s7ZAsMxTlTd1wymcAbQSTg8jfzLbmp2CF4TU+Ki5pOByEmCezBdx3hci9hflOiddttxamjAuWbLq769bJ1FYWR7vJqnUnJsWz3cNsI3S8x8zhX1R4DkvSx9tRrY6EjLv4EB9TYSVXSq1UGUnN5qJWFiHXjW3lPS4TnGd4GJjU8Bk4J3wSphg2R77X+"
       },
-      "source_commit": "8704988bfb28e5459efbb2fbfde27417b224e17a",
+      "source_commit": "50587c4d718a5c38903d0e6737b1ab762fa09855",
       "version": 2
     },
     "manifest_key_id": "mc-client-caf94007b07dc90b",
-    "manifest_sha256": "da93e1b61f94e3b87c46cb2ba7ba6e6f2eb70c018770111573eee0ab2f404a54",
-    "sha256": "b6aa239b8a8e747124e92bd12e854c1c79263fcd1496fb77ee873e6001bc09d7",
-    "source_commit": "8704988bfb28e5459efbb2fbfde27417b224e17a",
-    "supersedes": "2.2.15",
-    "tag": "linux-client-v2.3.0",
-    "version": "2.3.0"
+    "manifest_sha256": "e370373ddc1fe938f67c59b4db9b1d518f1a8b64358bcf7ac70668dc2757e4e9",
+    "sha256": "c914f68c5c8fd9c84fe86819978805da3cba80c9c4c118d4eb9dac68e35ea4a6",
+    "source_commit": "50587c4d718a5c38903d0e6737b1ab762fa09855",
+    "supersedes": "2.3.0",
+    "tag": "linux-client-v2.3.1",
+    "version": "2.3.1"
   },
   "schema": "meilleur-client-public-release-index/v1",
   "status": "published"
